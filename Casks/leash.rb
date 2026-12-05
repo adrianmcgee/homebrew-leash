@@ -10,8 +10,8 @@
 # The placeholder sha256 below is intentional — `brew` will refuse to install
 # until release.sh stamps the real checksum, so a half-staged cask can't mislead.
 cask "leash" do
-  version "2.24"
-  sha256 "a8483923ece24dbd68dc1325d3359598a220614eb91fb2088d4e96dc6a5805fd"
+  version "2.25"
+  sha256 "1a066548a6278271b30f71bf67818af2e5c1a63f1af9b5a765bead04133043d8"
 
   url "https://github.com/adrianmcgee/leash/releases/download/v#{version}/Leash.dmg",
       verified: "github.com/adrianmcgee/leash/"
